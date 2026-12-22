@@ -76,13 +76,13 @@ Additional libraries may be required to run the Jupyter notebook.
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/Hariniiib/Real-time-facial-emotion-recognize-.git
+git clone https://github.com/Hariniiib/Real-time-facial-Emotion-recognize-.git
 ```
 
 2. Navigate to the project directory:
 
 ```bash
-cd Real-time-facial-emotion-recognize-
+cd Real-Time-Facial-Emotion-Recognize-
 ```
 
 3. Install the required Python libraries:
