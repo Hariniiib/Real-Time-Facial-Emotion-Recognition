@@ -1,4 +1,4 @@
-# Real-Time Facial Emotion Recognizer
+# Real-Time Facial Emotion Recognition
 
 A Python-based facial emotion recognition system that uses computer vision and deep learning to detect faces and classify facial expressions from a live webcam feed.
 
@@ -76,13 +76,13 @@ Additional libraries may be required to run the Jupyter notebook.
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/Hariniiib/Real-Time-Facial-Emotion-recognize-.git
+git clone https://github.com/Hariniiib/Real-Time-Facial-Emotion-Recognition.git
 ```
 
 2. Navigate to the project directory:
 
 ```bash
-cd Real-Time-Facial-Emotion-Recognize-
+cd Real-Time-Facial-Emotion-Recognition
 ```
 
 3. Install the required Python libraries:
